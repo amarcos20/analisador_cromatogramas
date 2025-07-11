@@ -5,7 +5,7 @@
 - Python 3.7 ou superior
 
 ### 2. Clonar ou trasnferir os ficheiros necessários
-Onde diz CODE em **verde** podemos transferir um zip com todos os ficheiros
+Onde diz na visão inicial do github **CODE em **verde**** podemos transferir um zip com todos os ficheiros
 
 Certificar de que tens os seguintes ficheiros na mesma pasta:
 
@@ -42,7 +42,7 @@ No terminal, corre o seguinte comando:
 streamlit run interface_polyfoxscreen.py
 ```
 
-O Streamlit irá abrir automaticamente a aplicação no teu browser (geralmente em http://localhost:8501).
+O Streamlit irá abrir automaticamente a aplicação no browser (geralmente em http://localhost:8501).
 
 ---
 
