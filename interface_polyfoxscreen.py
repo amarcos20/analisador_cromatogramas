@@ -4,10 +4,6 @@ Analisador de Cromatogramas com Conversão DAT
 
 Uma aplicação Streamlit para análise de cromatogramas e conversão de ficheiros .dat.
 
-Autor: [Seu Nome]
-Data: 2025
-Versão: 2.0
-
 Dependências:
 - streamlit
 - pandas
