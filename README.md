@@ -1,4 +1,4 @@
-## ⚙️ Requisitos e Instalação
+##  Requisitos e Instalação
 
 ### 1. Pré-requisitos
 
@@ -29,12 +29,12 @@ Este comando irá instalar automaticamente todas as bibliotecas necessárias, in
 - `yadg[ezchrom]` (para conversão de ficheiros `.dat`)
 - `hplc` (para análise automática de picos)
 
-> ⚠️ Nota: A aplicação não funciona mesmo sem `yadg` ou `hplc`.
+>  Nota: A aplicação não funciona mesmo sem `yadg` ou `hplc`.
 
 ---
 
 
-## 🚀 Como Executar a Aplicação
+##  Como Executar a Aplicação
 
 No terminal, corre o seguinte comando:
 
@@ -46,7 +46,7 @@ O Streamlit irá abrir automaticamente a aplicação no browser (geralmente em h
 
 ---
 
-## 🧪 Funcionalidades da Aplicação
+##  Funcionalidades da Aplicação
 
 - **Conversão DAT → CSV**  
   Carrega ficheiros `.dat` provenientes do EZChrom e converte-os para `.csv` de forma simples.
